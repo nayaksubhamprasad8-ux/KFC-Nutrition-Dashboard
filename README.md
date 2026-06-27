@@ -7,6 +7,8 @@ An interactive **Power BI Dashboard** that analyzes the nutritional information 
 ## 📸 Dashboard Preview
 
 > Dashboard PDF is available in the **assets** folder.
+> <img width="1040" height="797" alt="image" src="https://github.com/user-attachments/assets/473eb22e-ee86-49b1-9cf4-c255913555e3" />
+
 
 ---
 
